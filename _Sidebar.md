@@ -5,4 +5,4 @@
 
 # Blocks
 
-[Gold Button](https://github.com/RedstoneParadox/NiceToHave/wiki/Gold_Button)
+[Gold Button](https://github.com/RedstoneParadox/NiceToHave/wiki/Gold-Button)
